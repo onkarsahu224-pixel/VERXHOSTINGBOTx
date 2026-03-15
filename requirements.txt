@@ -1,0 +1,4 @@
+python-telegram-bot==20.7
+flask==3.0.2
+psutil==5.9.8
+speedtest-cli==2.1.3

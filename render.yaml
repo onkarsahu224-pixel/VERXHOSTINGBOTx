@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: blac-hosting-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false        # You fill this in Render dashboard
+      - key: OWNER_ID
+        sync: false        # Your Telegram user ID
+      - key: BOT_NAME
+        value: "🏮 BLAC HOSTING"
+      - key: MAX_FILES
+        value: "5"
+      - key: CHANNEL_LINK
+        value: ""          # Optional: your Telegram channel link
+      - key: CONTACT_INFO
+        value: "@YourUsername"
